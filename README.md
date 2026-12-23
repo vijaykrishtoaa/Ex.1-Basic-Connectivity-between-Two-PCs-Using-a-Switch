@@ -39,6 +39,11 @@ For Router Configuration (CLI):<br>
 
 ________________________________________
 # Output (Screenshots / Ping Results)
+<img width="1917" height="1078" alt="Screenshot 2026-12-23 174739" src="https://github.com/user-attachments/assets/7586d7fc-6077-49c3-b980-3743bea60c78" />
+<img width="1916" height="1075" alt="Screenshot 2026-12-23 174829" src="https://github.com/user-attachments/assets/506d01e1-eda6-4bdc-b287-d3c237654f0f" />
+<img width="1915" height="1073" alt="Screenshot 2026-12-23 174838" src="https://github.com/user-attachments/assets/7fe7f750-8851-4c5c-90ee-ab9c10f5ef4f" />
+
+
 
 Insert screenshots showing ping success, configuration, or simulation results.
 ________________________________________
